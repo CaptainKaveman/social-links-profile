@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap");
+
+:root {
+  /* Colors */
+  --green: hsl(75, 94%, 57%);
+  --white: hsl(0, 0%, 100%);
+
+  --gray-7: hsl(0, 0%, 20%);
+  --gray-8: hsl(0, 0%, 12%);
+  --gray-9: hsl(0, 0%, 8%);
+
+  /* Typography */
+  --ff: "Inter", sans-serif;
+
+  --fw-s: 400;
+  --fw-m: 600;
+  --fw-l: 700;
+
+  --fs-para: 14px;
+}
+
+body {
+  margin: 0 auto;
+  background-color: var(--gray-9);
+  color: var(--white);
+  font-family: var(--ff);
+}
+
+p {
+  font-size: var(--fs-para);
+}
+
+/* Footer */
+/* .attribution {
+
+} */
