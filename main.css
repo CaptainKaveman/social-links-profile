@@ -115,6 +115,7 @@ li:first-child {
 .social-btn:target {
   color: var(--gray-9);
   background-color: var(--green);
+  /* transition: 1s; */
 }
 
 /* Footer */
