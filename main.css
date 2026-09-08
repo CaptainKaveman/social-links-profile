@@ -22,8 +22,8 @@
   --fw-m: 600;
   --fw-l: 700;
 
-  --fs-para: 14px;
-  --fs-large: 24px;
+  --fs-para: 0.875rem;
+  --fs-large: 1.5rem;
 }
 
 body {
@@ -81,13 +81,6 @@ ul {
   list-style: none;
 }
 
-/* li:nth-child(2),
-li:nth-child(3),
-li:nth-child(4),
-li:nth-child(5) {
-  padding-top: 16px;
-} */
-
 li {
   padding-top: 16px;
 }
@@ -112,10 +105,9 @@ li:first-child {
 }
 
 .social-btn:hover,
-.social-btn:target {
+.social-btn:focus-visible {
   color: var(--gray-9);
   background-color: var(--green);
-  /* transition: 1s; */
 }
 
 /* Footer */

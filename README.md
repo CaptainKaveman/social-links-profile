@@ -72,6 +72,17 @@ The biggest thing I learned was how the `transition` property works: `transition
 }
 ```
 
+Optional method to manually set the padding for the social link buttons. This is what I originally used, but opted for a simplier approach that set the `padding-top` on li selector then use `li:first-child` to remove the `padding-top` on the first link.
+
+```css
+li:nth-child(2),
+li:nth-child(3),
+li:nth-child(4),
+li:nth-child(5) {
+  padding-top: 16px;
+}
+```
+
 ### Continued development
 
 This project will be developed to become personalized with my name and social media links. I would like to explore some animation changes for the `:hover` states. I would also like to expore using Grid for a project like this, since I tend to initially go with Flex.
