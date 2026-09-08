@@ -1,4 +1,10 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap");
+@font-face {
+  font-family: "Inter";
+  src: url(./assets/fonts/Inter-VariableFont_wght.ttf) format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   /* Colors */
@@ -17,6 +23,7 @@
   --fw-l: 700;
 
   --fs-para: 14px;
+  --fs-large: 24px;
 }
 
 body {
@@ -27,39 +34,87 @@ body {
   font-family: var(--ff);
 }
 
-p {
-  font-size: var(--fs-para);
-}
-
-/* .flex {
+.flex {
   display: flex;
   justify-content: center;
   align-items: center;
   height: 100vh;
-} */
+}
 
-.container {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
+.card {
   width: 90%;
-  margin: 0 auto;
-  padding: 1em;
+  padding: 24px;
   background-color: var(--gray-8);
+  border-radius: 12px;
+  text-align: center;
 }
 
 .user-img {
-  /* margin: 0 auto; */
-  width: 20%;
+  margin: 0 auto;
+  width: 30%;
   border-radius: 50%;
 }
 
+.user {
+  padding: 24px 0;
+}
+
+.user-name {
+  font-size: var(--fs-large);
+  font-weight: var(--fw-l);
+}
+
+.user-location {
+  color: var(--green);
+  font-size: var(--fs-para);
+  font-weight: var(--fw-m);
+}
+
+.user-info {
+  font-size: var(--fs-para);
+  font-weight: var(--fw-s);
+  padding-bottom: 24px;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+/* li:nth-child(2),
+li:nth-child(3),
+li:nth-child(4),
+li:nth-child(5) {
+  padding-top: 16px;
+} */
+
+li {
+  padding-top: 16px;
+}
+
+li:first-child {
+  padding-top: 0;
+}
+
 .social-btn {
-  width: 95%;
-  padding: 0.5em;
-  background-color: var(--gray-7);
+  width: 100%;
+  display: inline-block;
+  padding: 12px;
   color: var(--white);
+  background-color: var(--gray-7);
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: var(--fs-para);
+  font-weight: var(--fw-m);
+  transition:
+    color 1s,
+    background-color 1s;
+}
+
+.social-btn:hover,
+.social-btn:target {
+  color: var(--gray-9);
+  background-color: var(--green);
 }
 
 /* Footer */
@@ -76,5 +131,20 @@ footer {
 }
 
 .attribution a {
-  color: hsl(228, 45%, 44%);
+  color: var(--green);
+  text-decoration: none;
+}
+
+.attribution a:hover,
+.attribution a:focus-visible {
+  color: var(--white);
+  cursor: pointer;
+  transition: 0.8s;
+}
+
+@media (min-width: 450px) {
+  .card {
+    width: 384px;
+    padding: 40px;
+  }
 }
